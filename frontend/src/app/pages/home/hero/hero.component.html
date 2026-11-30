@@ -20,8 +20,8 @@
 
     <div class="visual">
       <div class="foto-principal">
-        <app-foto [url]="destaque?.imagemUrl" [nome]="destaque?.nome" />
-        <p class="legenda">{{ destaque ? destaque.nome + ': feito na hora, direto da cozinha.' : 'Feito na hora, direto da cozinha.' }}</p>
+        <app-foto [url]="destaque?.imagemUrl || fotoPadrao" [nome]="destaque?.imagemUrl ? destaque?.nome : 'Hambúrguer artesanal'" />
+        <p class="legenda">{{ destaque?.imagemUrl ? destaque!.nome + ': feito na hora, direto da cozinha.' : 'Feito na hora, direto da cozinha.' }}</p>
       </div>
       <span class="selo-redondo">Feito<br>na hora</span>
       @if (segundo?.imagemUrl) {

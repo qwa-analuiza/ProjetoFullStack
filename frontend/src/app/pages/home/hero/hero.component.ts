@@ -15,4 +15,6 @@ export class HeroComponent {
   @Input() destaque?: PratoCardapio;
   @Input() segundo?: PratoCardapio;
   @Input() total = 0;
+  /** Foto usada quando o prato em destaque não tem imagem (ex.: cardápio ainda vazio). */
+  readonly fotoPadrao = '/imagens/pratos/burger.jpg';
 }
