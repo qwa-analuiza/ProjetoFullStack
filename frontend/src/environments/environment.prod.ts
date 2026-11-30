@@ -1,8 +1,8 @@
 /**
  * Configuração de produção (ng build). Substitui environment.ts automaticamente.
- * TROQUE apiUrl pelo endereço público do backend antes de publicar.
+ * apiUrl aponta para o backend publicado no Render.
  */
 export const environment = {
   production: true,
-  apiUrl: 'https://api.seudominio.com/api'
+  apiUrl: 'https://projetofullstack-y5tl.onrender.com/api'
 };
